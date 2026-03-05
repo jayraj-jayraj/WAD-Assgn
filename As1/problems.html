@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CodeLearn - Problems</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    /* NAVBAR */
+    nav {
+      background: #fff;
+      border-bottom: 1px solid #e5e5e5;
+      padding: 16px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo { font-size: 22px; font-weight: 700; }
+    .logo span { color: #4f8ef7; }
+    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-links a { text-decoration: none; color: #555; font-size: 15px; }
+    .nav-links a:hover, .nav-links a.active { color: #4f8ef7; }
+    .btn-nav {
+      background: #4f8ef7; color: #fff;
+      padding: 9px 22px; border: none; border-radius: 8px;
+      font-size: 14px; font-family: 'Poppins', sans-serif; font-weight: 600; cursor: pointer;
+    }
+
+    /* PAGE HEADER */
+    .page-header {
+      background: #fff;
+      border-bottom: 1px solid #e5e5e5;
+      padding: 28px 40px;
+    }
+    .page-header h1 { font-size: 24px; font-weight: 700; margin-bottom: 4px; }
+    .page-header p { font-size: 14px; color: #888; }
+
+    /* FILTERS */
+    .filters {
+      padding: 20px 40px;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+      background: #fff;
+      border-bottom: 1px solid #e5e5e5;
+    }
+    .filter-btn {
+      padding: 7px 16px;
+      border: 1px solid #e5e5e5;
+      background: #fff;
+      border-radius: 20px;
+      font-size: 13px;
+      font-family: 'Poppins', sans-serif;
+      cursor: pointer;
+      color: #555;
+    }
+    .filter-btn:hover, .filter-btn.active {
+      background: #4f8ef7;
+      border-color: #4f8ef7;
+      color: #fff;
+    }
+    .search {
+      margin-left: auto;
+      padding: 8px 16px;
+      border: 1px solid #e5e5e5;
+      border-radius: 8px;
+      font-size: 14px;
+      font-family: 'Poppins', sans-serif;
+      outline: none;
+      width: 220px;
+    }
+    .search:focus { border-color: #4f8ef7; }
+
+    /* TABLE */
+    .table-wrap {
+      padding: 32px 40px;
+    }
+    table {
+      width: 100%;
+      background: #fff;
+      border: 1px solid #e5e5e5;
+      border-radius: 12px;
+      border-collapse: collapse;
+      overflow: hidden;
+    }
+    th {
+      background: #f5f7ff;
+      text-align: left;
+      padding: 14px 20px;
+      font-size: 13px;
+      color: #888;
+      font-weight: 600;
+      border-bottom: 1px solid #e5e5e5;
+    }
+    td {
+      padding: 16px 20px;
+      font-size: 14px;
+      border-bottom: 1px solid #f0f0f0;
+    }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: #fafbff; }
+
+    .problem-name { font-weight: 600; color: #333; }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .easy   { background: #e8f8f0; color: #27ae60; }
+    .medium { background: #fef9e7; color: #d68910; }
+    .hard   { background: #fdecea; color: #e74c3c; }
+
+    .topic-tag {
+      display: inline-block;
+      background: #eef4ff;
+      color: #4f8ef7;
+      font-size: 12px;
+      padding: 3px 9px;
+      border-radius: 20px;
+      margin-right: 4px;
+    }
+
+    .btn-solve {
+      background: #4f8ef7;
+      color: #fff;
+      border: none;
+      padding: 7px 16px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-solve:hover { background: #3a78e0; }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+      color: #aaa;
+      border-top: 1px solid #e5e5e5;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Code<span>Learn</span></div>
+    <ul class="nav-links">
+      <li><a href="#">Courses</a></li>
+      <li><a href="#" class="active">Problems</a></li>
+      <li><a href="#">Paths</a></li>
+    </ul>
+    <button class="btn-nav">Sign Up Free</button>
+  </nav>
+
+  <div class="page-header">
+    <h1>Practice Problems</h1>
+    <p>2,000+ problems to sharpen your coding skills.</p>
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active">All</button>
+    <button class="filter-btn">Easy</button>
+    <button class="filter-btn">Medium</button>
+    <button class="filter-btn">Hard</button>
+    <button class="filter-btn">Arrays</button>
+    <button class="filter-btn">Strings</button>
+    <button class="filter-btn">Trees</button>
+    <button class="filter-btn">Dynamic Programming</button>
+    <input class="search" type="text" placeholder="Search problems..."/>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Problem</th>
+          <th>Difficulty</th>
+          <th>Topics</th>
+          <th>Acceptance</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="color:#aaa">001</td>
+          <td><span class="problem-name">Two Sum</span></td>
+          <td><span class="badge easy">Easy</span></td>
+          <td><span class="topic-tag">Array</span><span class="topic-tag">Hash Map</span></td>
+          <td style="color:#888">49%</td>
+          <td><button class="btn-solve">Solve</button></td>
+        </tr>
+        <tr>
+          <td style="color:#aaa">015</td>
+          <td><span class="problem-name">3Sum</span></td>
+          <td><span class="badge medium">Medium</span></td>
+          <td><span class="topic-tag">Array</span><span class="topic-tag">Two Pointers</span></td>
+          <td style="color:#888">32%</td>
+          <td><button class="btn-solve">Solve</button></td>
+        </tr>
+        <tr>
+          <td style="color:#aaa">023</td>
+          <td><span class="problem-name">Merge k Sorted Lists</span></td>
+          <td><span class="badge hard">Hard</span></td>
+          <td><span class="topic-tag">Linked List</span><span class="topic-tag">Heap</span></td>
+          <td style="color:#888">51%</td>
+          <td><button class="btn-solve">Solve</button></td>
+        </tr>
+        <tr>
+          <td style="color:#aaa">053</td>
+          <td><span class="problem-name">Maximum Subarray</span></td>
+          <td><span class="badge medium">Medium</span></td>
+          <td><span class="topic-tag">DP</span><span class="topic-tag">Array</span></td>
+          <td style="color:#888">50%</td>
+          <td><button class="btn-solve">Solve</button></td>
+        </tr>
+        <tr>
+          <td style="color:#aaa">070</td>
+          <td><span class="problem-name">Climbing Stairs</span></td>
+          <td><span class="badge easy">Easy</span></td>
+          <td><span class="topic-tag">DP</span></td>
+          <td style="color:#888">51%</td>
+          <td><button class="btn-solve">Solve</button></td>
+        </tr>
+        <tr>
+          <td style="color:#aaa">104</td>
+          <td><span class="problem-name">Max Depth of Binary Tree</span></td>
+          <td><span class="badge easy">Easy</span></td>
+          <td><span class="topic-tag">Tree</span><span class="topic-tag">DFS</span></td>
+          <td style="color:#888">74%</td>
+          <td><button class="btn-solve">Solve</button></td>
+        </tr>
+        <tr>
+          <td style="color:#aaa">200</td>
+          <td><span class="problem-name">Number of Islands</span></td>
+          <td><span class="badge medium">Medium</span></td>
+          <td><span class="topic-tag">Graph</span><span class="topic-tag">BFS</span></td>
+          <td style="color:#888">57%</td>
+          <td><button class="btn-solve">Solve</button></td>
+        </tr>
+        <tr>
+          <td style="color:#aaa">295</td>
+          <td><span class="problem-name">Find Median from Data Stream</span></td>
+          <td><span class="badge hard">Hard</span></td>
+          <td><span class="topic-tag">Heap</span><span class="topic-tag">Design</span></td>
+          <td style="color:#888">51%</td>
+          <td><button class="btn-solve">Solve</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <footer>© 2026 CodeLearn. All rights reserved.</footer>
+
+  <script>
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  </script>
+
+</body>
+</html>

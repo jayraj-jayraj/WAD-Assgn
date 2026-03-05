@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration Successful</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f4f6f9;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 15px rgba(0,0,0,0.1);
+width:350px;
+}
+
+h2{
+color:green;
+text-align:center;
+}
+
+p{
+margin:8px 0;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h2>Registration Successful 🎉</h2>
+
+<div id="userInfo"></div>
+
+</div>
+
+<script>
+
+let user=JSON.parse(localStorage.getItem("user"));
+
+if(user){
+
+document.getElementById("userInfo").innerHTML=`
+
+<p><b>Full Name:</b> ${user.name}</p>
+<p><b>Phone:</b> ${user.phone}</p>
+<p><b>Email:</b> ${user.email}</p>
+<p><b>Address:</b> ${user.address}</p>
+<p><b>Gender:</b> ${user.gender}</p>
+<p><b>Date of Birth:</b> ${user.dob}</p>
+
+`;
+
+}
+
+</script>
+
+</body>
+</html>

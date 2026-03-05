@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CodeLearn Registration</title>
+<link rel="stylesheet" href="style.css">
+<script src="register.js" defer></script>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>CodeLearn Registration</h2>
+
+<form id="registerForm">
+
+<div class="field">
+<label>Full Name</label>
+<input type="text" id="name">
+<span id="nameError"></span>
+</div>
+
+<div class="field">
+<label>Phone Number</label>
+<input type="text" id="phone">
+<span id="phoneError"></span>
+</div>
+
+<div class="field">
+<label>Email</label>
+<input type="text" id="email">
+<span id="emailError"></span>
+</div>
+
+<div class="field">
+<label>Password</label>
+<input type="password" id="password">
+<span id="passwordError"></span>
+</div>
+
+<div class="field">
+<label>Confirm Password</label>
+<input type="password" id="confirmPassword">
+<span id="confirmError"></span>
+</div>
+
+<div class="field">
+<label>Address</label>
+<textarea id="address"></textarea>
+<span id="addressError"></span>
+</div>
+
+<div class="field">
+<label>Gender</label>
+<div class="radio">
+<input type="radio" name="gender" value="Male"> Male
+<input type="radio" name="gender" value="Female"> Female
+</div>
+<span id="genderError"></span>
+</div>
+
+<div class="field">
+<label>Date of Birth</label>
+<input type="date" id="dob">
+<span id="dobError"></span>
+</div>
+
+<div class="field checkbox">
+<input type="checkbox" id="terms">
+<label>I agree to Terms and Conditions</label>
+<span id="termsError"></span>
+</div>
+
+<button type="submit">Register</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
